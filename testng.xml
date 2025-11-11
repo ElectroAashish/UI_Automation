@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- 
+TestNG Suite Definition:
+- Defines a suite named "Suite".
+- Contains a test named "Test".
+- Specifies two test classes and controls which methods should run.
+-->
+<suite name="Suite">
+  
+  <!-- Test Block: Defines a logical test grouping -->
+  <test name="Test">
+    
+    <classes>
+      
+      <!-- First test class with method inclusion -->
+      <class name="FrameworkPart1NestNG.TestNG1">
+        <methods>
+          <include name="method1"/> <!-- Only method1 will run from TestNG1 class -->
+        </methods>
+      </class>
+
+      <!-- Second test class with method exclusion -->
+      <class name="FrameworkPart1NestNG.TestNG2">
+        <methods>
+          <exclude name="method13"/> <!-- method13 will NOT run in TestNG2 class -->
+        </methods>
+      </class>
+
+    </classes>
+    
+  </test> <!-- End of Test Block -->
+
+</suite> <!-- End of Suite Block -->
